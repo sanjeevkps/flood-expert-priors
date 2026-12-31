@@ -1,0 +1,10 @@
+model,PR_AUC,low95,high95
+network,0.553,0.446,0.666
+network + prior,0.563,0.454,0.661
+"network, Kosi scaling",0.513,0.401,0.619
+"network + prior, Kosi scaling",0.507,0.397,0.61
+trees,0.435,0.33,0.55
+trees + prior,0.484,0.374,0.589
+"local network, all blocks",0.56,0.461,0.65
+"local trees, all blocks",0.487,0.383,0.598
+expert map,0.446,0.339,0.545

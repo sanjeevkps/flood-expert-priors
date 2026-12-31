@@ -1,0 +1,9 @@
+measure,value,low95,high95
+class-wise: flooded covered,0.9,0.838,0.936
+class-wise: dry covered,0.893,0.858,0.928
+class-wise: uncertain,0.193,0.154,0.234
+ordinary: flooded covered,0.34,0.224,0.434
+ordinary: dry covered,0.966,0.947,0.982
+ordinary: uncertain,0.036,0.023,0.052
+mapped as flood only,0.176,0.12,0.227
+"of those, flooded",0.459,0.397,0.505

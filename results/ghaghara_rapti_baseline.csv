@@ -1,0 +1,10 @@
+test,model,PR_AUC,ROC_AUC,low95,high95
+Random,"Logistic regression, 2 factors",0.391,0.796,0.304,0.449
+Random,"Boosted trees, 8 factors",0.746,0.947,0.67,0.792
+Unseen places,"Logistic regression, 2 factors",0.358,0.791,0.282,0.412
+Unseen places,"Boosted trees, 8 factors",0.552,0.904,0.482,0.621
+Unseen year,"Logistic regression, 2 factors",0.385,0.791,0.302,0.438
+Unseen year,"Boosted trees, 8 factors",0.729,0.941,0.646,0.777
+Unseen place and year,"Logistic regression, 2 factors",0.354,0.787,0.28,0.406
+Unseen place and year,"Boosted trees, 8 factors",0.534,0.896,0.459,0.606
+Unseen year,Past flood frequency,0.754,0.924,0.692,0.793

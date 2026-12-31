@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+title: "AHP-guided XGBoost and CNN models for flood susceptibility mapping: code and data"
+authors:
+  - family-names: Prasad
+    given-names: Sanjeev Kumar
+    affiliation: Galgotias University
+  - family-names: Sharma
+    given-names: Tripti
+    affiliation: Noida Institute of Engineering and Technology
+  - family-names: Mishra
+    given-names: Priya
+    affiliation: ABES Engineering College
+type: software
