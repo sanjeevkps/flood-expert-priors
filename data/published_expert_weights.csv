@@ -1,0 +1,12 @@
+Study area,Source,Elevation,Slope,River distance,Drainage density,TWI,Land cover,HAND
+"Ganga basin, India",https://doi.org/10.5194/egusphere-2024-3901,0.31,0.21,0.12,0.06,0.0,0.0,0.0
+"Gandak basin, India",https://doi.org/10.5194/isprs-annals-X-5-W2-2025-51-2025,0.122,0.177,0.084,0.084,0.0,0.028,0.0
+"Dhangadhi, Nepal",https://doi.org/10.3126/jngs.v69i1.88319,0.05,0.08,0.32,0.0,0.0,0.19,0.0
+"Rangpur, Bangladesh",https://doi.org/10.1016/j.nhres.2023.09.012,0.2237,0.1774,0.1369,0.1147,0.0574,0.0369,0.1837
+"Sunamganj, Bangladesh",https://journals.juniv.edu/index.php/tjr/article/download/289/247/738,0.08,0.14,0.23,0.15,0.13,0.1,0.0
+"Faridpur and Manikganj, Bangladesh",https://iccesd.kuet.ac.bd/Papers/418.pdf,0.0,0.07,0.224,0.0,0.13,0.032,0.0
+"Mongla, Bangladesh",https://iccesd.kuet.ac.bd/Papers/1450.pdf,0.09,0.07,0.14,0.25,0.08,0.0,0.0
+"Sharankhola, Bangladesh",https://iccesd.kuet.ac.bd/Papers/1450.pdf,0.08,0.07,0.32,0.25,0.07,0.0,0.0
+"Halda basin, Bangladesh",https://iccesd.kuet.ac.bd/Papers/1229.pdf,0.09,0.05,0.24,0.38,0.0,0.07,0.0
+"Larkana, Pakistan",https://doi.org/10.1038/s41598-025-96107-2,0.115,0.167,0.22,0.0,0.053,0.082,0.0
+"Punjab, Pakistan",https://doi.org/10.3390/atmos16010022,0.14,0.08,0.21,0.09,0.13,0.08,0.0
